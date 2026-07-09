@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-deep: #120B24;
+  --color-brand-surface: #2D1B4D;
+  --color-brand-accent: #FACC15;
+  --color-brand-primary: #EF4444;
+}
+
+body {
+  background-color: #fdfaf3;
+  @apply text-brand-deep overflow-x-hidden antialiased;
+}
+
+.glass-panel {
+  @apply bg-white/40 backdrop-blur-md border border-black/5 shadow-sm;
+}
+
+.storybook-page {
+  @apply rounded-2xl shadow-lg border border-black/5;
+}

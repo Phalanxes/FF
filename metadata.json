@@ -1,0 +1,6 @@
+{
+  "name": "Sparky's Storybook",
+  "description": "A magical storytelling companion for kids to co-create 5-page flip-books with AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
